@@ -31,7 +31,7 @@ to enable and use all the necessary services.
    remotely for improved reliability and collaboration:
 
    ```bash
-   gsutil mb "gs://$PROJECT_ID-tf"
+   gcloud storage buckets create "gs://$PROJECT_ID-tf"
 
    cat <<EOF >terraform/backend.tf
    terraform {
